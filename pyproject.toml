@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "enterprise-graphrag-knowledge-graph"
+version = "0.1.0"
+description = "Reference enterprise GraphRAG knowledge graph with hybrid retrieval, community summaries, RBAC filtering, and offline mocks."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Rajesh Kumar Rajput", email = "Rajesh.rajput97@gmail.com" }]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
